@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GEMA : tutoriels informatiques, intelligence artificielle, maintenance PC, smartphones et sécurité numérique.">
+  <meta name="theme-color" content="#69c5f2">
+  <title>GEMA — Le numérique expliqué simplement</title>
+  <link rel="icon" type="image/png" href="assets/gema-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Accueil GEMA">
+        <img src="assets/gema-logo.png" alt="Logo GEMA">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <nav id="mainNav" class="main-nav" aria-label="Navigation principale">
+        <a class="active" href="#accueil">Accueil</a>
+        <a href="#articles">Articles</a>
+        <a href="#rubriques">Rubriques</a>
+        <a href="#apropos">À propos</a>
+        <a class="nav-contact" href="mailto:contact@gema.example">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> LE MÉDIA TECHNOLOGIQUE</span>
+          <h1>La technologie devient <span>plus simple</span> avec GEMA.</h1>
+          <p>Des tutoriels pratiques, des conseils informatiques et des explications sur l'intelligence artificielle pour mieux utiliser le numérique au quotidien.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#articles">Explorer les articles <span>→</span></a>
+            <a class="text-link" href="#rubriques">Découvrir les rubriques</a>
+          </div>
+          <div class="hero-note"><span class="note-check">✓</span> Des explications accessibles, étape par étape.</div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration technologique">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="visual-card main-visual-card">
+            <div class="visual-card-top"><span class="mini-dot red"></span><span class="mini-dot blue"></span><span class="mini-dot pale"></span><span class="visual-label">GEMA / DIGITAL</span></div>
+            <div class="chip-icon">G</div>
+            <div class="visual-lines"><i></i><i></i><i></i></div>
+            <div class="visual-bottom"><span>Comprendre</span><b>•</b><span>Apprendre</span><b>•</b><span>Progresser</span></div>
+          </div>
+          <div class="floating-tag tag-ai"><span>✦</span> Intelligence artificielle</div>
+          <div class="floating-tag tag-pc"><span>⌘</span> Informatique pratique</div>
+          <div class="visual-spark spark-one"></div><div class="visual-spark spark-two"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner">
+        <span>GEMA, votre guide numérique</span><i></i><span>Conseils pratiques</span><i></i><span>Technologie accessible</span>
+      </div>
+    </section>
+
+    <section class="section" id="articles">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">À LIRE ET À APPRENDRE</span><h2>Les derniers articles</h2><p>Des ressources pour comprendre et maîtriser vos outils numériques.</p></div>
+          <a class="all-link" href="#rubriques">Voir les rubriques <span>→</span></a>
+        </div>
+        <div class="search-row">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher un article..." aria-label="Rechercher un article"></label>
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="Tous">Tout</button>
+            <button class="filter" data-filter="Informatique">Informatique</button>
+            <button class="filter" data-filter="Intelligence artificielle">IA</button>
+            <button class="filter" data-filter="Maintenance PC">Maintenance PC</button>
+            <button class="filter" data-filter="Sécurité numérique">Sécurité</button>
+          </div>
+        </div>
+        <div class="article-grid" id="articleGrid">
+          <article class="article-card" data-category="Maintenance PC" data-search="ordinateur lent windows diagnostic entretien disque démarrage">
+            <div class="article-art art-blue"><span class="art-icon">⌘</span><span class="art-tag">MAINTENANCE PC</span><div class="art-caption">PC • PERFORMANCE</div></div>
+            <div class="article-content"><div class="article-meta">GUIDE PRATIQUE <span>•</span> 6 MIN DE LECTURE</div><h3>Ordinateur lent : les premières vérifications à faire</h3><p>Une méthode simple pour repérer les causes fréquentes d'un ralentissement avant d'intervenir.</p><a href="articles/ordinateur-lent.html" class="read-link">Lire le guide <span>→</span></a></div>
+          </article>
+          <article class="article-card" data-category="Intelligence artificielle" data-search="intelligence artificielle prompt chatgpt question outil ia débutant">
+            <div class="article-art art-red"><span class="art-icon">✦</span><span class="art-tag">INTELLIGENCE ARTIFICIELLE</span><div class="art-caption">IA • DÉBUTER</div></div>
+            <div class="article-content"><div class="article-meta">APPRENDRE <span>•</span> 5 MIN DE LECTURE</div><h3>Bien commencer avec l'intelligence artificielle</h3><p>Comment formuler une demande claire et vérifier les réponses d'un assistant IA.</p><a href="articles/debuter-avec-ia.html" class="read-link">Lire le guide <span>→</span></a></div>
+          </article>
+          <article class="article-card" data-category="Sécurité numérique" data-search="sécurité numérique mot de passe phishing hameçonnage compte protection">
+            <div class="article-art art-white"><span class="art-icon">◇</span><span class="art-tag">SÉCURITÉ NUMÉRIQUE</span><div class="art-caption">PROTÉGER • SES COMPTES</div></div>
+            <div class="article-content"><div class="article-meta">BONNES PRATIQUES <span>•</span> 4 MIN DE LECTURE</div><h3>Protéger ses comptes : 5 habitudes essentielles</h3><p>Des gestes simples pour réduire les risques de piratage et d'hameçonnage.</p><a href="articles/proteger-ses-comptes.html" class="read-link">Lire le guide <span>→</span></a></div>
+          </article>
+        </div>
+        <p class="no-results" id="noResults" hidden>Aucun article ne correspond à votre recherche.</p>
+      </div>
+    </section>
+
+    <section class="categories-section" id="rubriques">
+      <div class="container">
+        <div class="section-heading light-heading"><div><span class="section-kicker">EXPLOREZ GEMA</span><h2>Nos rubriques</h2><p>Choisissez un sujet et développez vos compétences numériques.</p></div></div>
+        <div class="category-grid">
+          <a class="category-item" href="#articles"><span class="category-icon">⌘</span><b>Informatique</b><small>Ordinateurs, systèmes et logiciels</small><span class="category-arrow">↗</span></a>
+          <a class="category-item" href="#articles"><span class="category-icon red-icon">✦</span><b>Intelligence artificielle</b><small>Outils IA et usages pratiques</small><span class="category-arrow">↗</span></a>
+          <a class="category-item" href="#articles"><span class="category-icon">⚙</span><b>Maintenance PC</b><small>Diagnostic et dépannage</small><span class="category-arrow">↗</span></a>
+          <a class="category-item" href="#articles"><span class="category-icon red-icon">▣</span><b>Smartphones</b><small>Android et applications</small><span class="category-arrow">↗</span></a>
+          <a class="category-item" href="#articles"><span class="category-icon">⌁</span><b>Sécurité numérique</b><small>Comptes, données et protection</small><span class="category-arrow">↗</span></a>
+          <a class="category-item" href="#articles"><span class="category-icon red-icon">▤</span><b>Formation</b><small>Bureautique et programmation</small><span class="category-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-mark">G<span>.</span></div>
+        <div><span class="section-kicker">À PROPOS DE GEMA</span><h2>La technologie, sans complication.</h2><p>GEMA est un projet de média numérique francophone consacré à l'informatique, aux outils numériques et aux nouvelles technologies. Notre ambition : rendre les connaissances utiles, compréhensibles et accessibles au plus grand nombre.</p><a class="text-link" href="mailto:contact@gema.example">Écrire à GEMA →</a></div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner"><div><span class="section-kicker">RESTEZ INFORMÉ</span><h2>Le numérique évolue. Apprenons ensemble.</h2><p>Retrouvez régulièrement de nouveaux guides et conseils sur GEMA.</p></div><a class="button button-light" href="https://wa.me/" target="_blank" rel="noopener">Suivre sur WhatsApp <span>→</span></a></div>
+    </section>
+
+    <section class="ad-note container" aria-label="Information publicitaire"><span class="ad-placeholder">ESPACE PUBLICITAIRE</span><p>Un emplacement pourra accueillir des annonces après validation du site par le réseau publicitaire choisi.</p></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><img src="assets/gema-logo.png" alt="GEMA"><p>Le savoir technologique accessible à tous.</p></div><div class="footer-links"><b>Explorer</b><a href="#articles">Articles</a><a href="#rubriques">Rubriques</a><a href="#apropos">À propos</a></div><div class="footer-links"><b>Informations</b><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a><a href="mailto:contact@gema.example">Contact</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> GEMA. Tous droits réservés.</span><span>Fait avec passion pour le numérique.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
