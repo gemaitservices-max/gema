@@ -1,25 +1,31 @@
-# GEMA — site web initial
+# GEMA — site web
 
-Cette première version est un site statique HTML/CSS/JavaScript, sans base de données ni frais d'hébergement obligatoires.
+Version prête à importer dans GitHub avec tous les fichiers directement à la racine du dépôt. Aucun sous-dossier n’est nécessaire.
 
-## Prévisualiser
-Ouvrez `index.html` dans un navigateur. Pour tester les liens et les pages d'articles, gardez toute l'arborescence du dossier.
+## Fichiers
 
-## Publier gratuitement avec Cloudflare Pages
-1. Créez un compte sur https://github.com/ et un dépôt nommé `gema`.
-2. Importez tout le contenu de ce dossier dans le dépôt (le fichier `index.html` doit être à la racine).
-3. Créez un compte sur https://dash.cloudflare.com/ .
-4. Dans Workers & Pages, créez une application Pages en connectant le dépôt GitHub.
-5. Pour un site HTML statique, laissez la commande de build vide et choisissez `/` comme répertoire de sortie.
-6. Déployez. Cloudflare attribuera une adresse `*.pages.dev`.
+- `index.html` : page d’accueil
+- `styles.css` : styles du site
+- `article.css` : styles des pages d’articles
+- `script.js` : menu, recherche et filtres
+- `gema-logo.png` : logo GEMA
+- `debuter-avec-ia.html`, `ordinateur-lent.html`, `proteger-ses-comptes.html` : articles
+- `mentions-legales.html` et `politique-confidentialite.html` : pages d’information
 
-## Avant une mise en ligne publique
-- Remplacez `contact@gema.example` par une vraie adresse.
-- Complétez les mentions légales et la politique de confidentialité.
-- Vérifiez les droits des images et contenus que vous ajouterez.
-- Les trois articles fournis sont des exemples de départ à relire et enrichir.
-- Les emplacements publicitaires sont uniquement réservés : aucun compte AdSense ni publicité n'est activé.
-- N'ajoutez pas de code AdSense avant l'approbation et la configuration appropriée.
+## Importation dans GitHub
 
-## Modifier les articles
-Les articles de démonstration se trouvent dans `articles/`. Pour ajouter un article, créez une page HTML en suivant la structure d'une page existante, puis ajoutez une carte dans `index.html`.
+1. Ouvrir le dépôt `gema`.
+2. Ajouter les fichiers de cette archive à la racine du dépôt (pas le dossier ZIP lui-même).
+3. Vérifier que `index.html` se trouve à la racine.
+4. Valider l’envoi avec un commit.
+
+## Publication
+
+Le site est statique en HTML/CSS/JavaScript. Il peut être publié avec GitHub Pages ou Cloudflare Pages.
+
+## À vérifier avant publication
+
+- Remplacer `contact@gema.example` par une vraie adresse.
+- Compléter les mentions légales et la politique de confidentialité.
+- Vérifier les droits des images et contenus ajoutés.
+- Les articles fournis sont des exemples de départ à relire et enrichir.
